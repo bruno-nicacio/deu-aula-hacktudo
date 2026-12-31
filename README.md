@@ -24,7 +24,7 @@ A Lei nº 15.100/2025 restringiu o uso do celular nas escolas, mas o aparelho co
 
 ## A experiência
 
-Projeto da equipe Arretados do Código no HACKTUDO 2026. O trabalho incluiu personas, mapas, benchmarkings e pitch, com protótipo navegável publicado e vídeo do projeto. Os arquivos completos estão na pasta do Drive e no cartão do Trello (13 arquivos anexados).
+Projeto da equipe Arretados do Código no HACKTUDO 2026. O trabalho incluiu personas, mapas, benchmarkings e pitch, com protótipo navegável publicado e vídeo do projeto.
 
 ## Contribuidores — Arretados do Código
 
@@ -49,8 +49,6 @@ Projeto da equipe Arretados do Código no HACKTUDO 2026. O trabalho incluiu pers
 - **Protótipo:** https://matheusalvescds.github.io/Deu_Aula/
 - **Vídeo:** https://youtu.be/eWJrJ0ODWSM
 - **Pitch:** https://canva.link/deu-aula-pitch-final-hacktudo-2026-pptx
-- Pasta do projeto no Drive: https://drive.google.com/drive/folders/1p7lJ7I9JR-VDJEchm0NI2ubsZ3WoRa4Z
-- Cartão no Trello (quadro Arquivos): https://trello.com/c/0FKy6I7I
 - LinkedIn (projetos): https://www.linkedin.com/in/bruno-nicacio/
 
 <!-- Pendências: foto/imagem do projeto e postagem específica no LinkedIn ainda não constam nas fontes. -->
